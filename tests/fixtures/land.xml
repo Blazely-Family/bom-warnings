@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<rss version="2.0">
+	<channel>
+		<title>Weather Warnings for New South Wales - land areas (made-up test data)</title>
+		<link>https://reg.bom.gov.au/fwo/IDZ00061.warnings_land_nsw.xml</link>
+		<item>
+			<title>05/14:20 EDT Severe Thunderstorm Warning for Sydney Metropolitan and Illawarra</title>
+			<link>https://reg.bom.gov.au/cgi-bin/wrap_fwo.pl?IDN21033.html</link>
+			<pubDate>Tue, 05 Jan 2099 03:20:00 GMT</pubDate>
+		</item>
+		<item>
+			<title>05/09:00 EDT Warning to Sheep Graziers for Sydney Metropolitan</title>
+			<link>https://reg.bom.gov.au/cgi-bin/wrap_fwo.pl?IDN29000.html</link>
+			<pubDate>Mon, 04 Jan 2099 22:00:00 GMT</pubDate>
+		</item>
+		<item>
+			<title>05/12:00 EDT Flood Warning for the Example River</title>
+			<link>https://reg.bom.gov.au/cgi-bin/wrap_fwo.pl?IDN36600.html</link>
+			<pubDate>Tue, 05 Jan 2099 01:00:00 GMT</pubDate>
+		</item>
+	</channel>
+</rss>

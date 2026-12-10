@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<amoc version="1.7">
+  <identifier>IDN21033</identifier>
+  <issue-time-utc>2099-01-05T03:20:00Z</issue-time-utc>
+  <expiry-time>2099-01-05T07:20:00Z</expiry-time>
+  <next-routine-issue-time-utc>2099-01-05T04:20:00Z</next-routine-issue-time-utc>
+  <service>WSW</service>
+  <sub-service>WST</sub-service>
+  <product-type>W</product-type>
+  <phase>NEW</phase>
+  <hazard index="1" parent-aac="NSW_FA001" phase="NEW" type="TSW" severity="SEV" start-time-utc="2099-01-05T03:20:00Z" end-time-utc="2099-01-05T07:20:00Z">
+    <area-list>
+      <area aac="NSW_PW005" phase="NEW" description="Sydney Metropolitan" type="public-district"/>
+      <area aac="NSW_PW006" phase="NEW" description="Illawarra" type="public-district"/>
+    </area-list>
+    <priority>W</priority>
+    <headline>Severe thunderstorms likely to produce damaging winds and large hailstones</headline>
+  </hazard>
+</amoc>

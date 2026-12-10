@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<amoc version="1.7">
+  <identifier>IDN29000</identifier>
+  <issue-time-utc>2099-01-04T22:00:00Z</issue-time-utc>
+  <expiry-time>2099-01-06T13:00:00Z</expiry-time>
+  <sub-service>WSG</sub-service>
+  <product-type>W</product-type>
+  <phase>NEW</phase>
+  <hazard index="1" phase="NEW" type="SGW" severity="UNK" start-time-utc="2099-01-04T22:00:00Z" end-time-utc="2099-01-06T13:00:00Z">
+    <area-list>
+      <area aac="NSW_PW005" phase="NEW" description="Sydney Metropolitan" type="public-district"/>
+    </area-list>
+    <headline>Cold temperatures, showers and wind for sheep graziers</headline>
+  </hazard>
+</amoc>
