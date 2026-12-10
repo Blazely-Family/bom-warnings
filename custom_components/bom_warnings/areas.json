@@ -1,0 +1,216 @@
+{
+ "NSW": {
+  "districts": {
+   "NSW_PW001": "Northern Rivers",
+   "NSW_PW002": "Mid North Coast",
+   "NSW_PW003": "Hunter",
+   "NSW_PW004": "Northern Tablelands",
+   "NSW_PW005": "Sydney Metropolitan",
+   "NSW_PW006": "Illawarra",
+   "NSW_PW007": "South Coast",
+   "NSW_PW008": "Central Tablelands",
+   "NSW_PW009": "Southern Tablelands",
+   "NSW_PW010": "Snowy Mountains",
+   "NSW_PW011": "North West Slopes and Plains",
+   "NSW_PW012": "Central West Slopes and Plains",
+   "NSW_PW013": "South West Slopes",
+   "NSW_PW014": "Riverina",
+   "NSW_PW015": "Lower Western",
+   "NSW_PW016": "Upper Western",
+   "NSW_PW017": "Australian Capital Territory"
+  },
+  "coasts": {
+   "NSW_MW001": "Eden Coast: Montague Island to Gabo Island",
+   "NSW_MW002": "Batemans Coast: Ulladulla to Montague Island",
+   "NSW_MW003": "Illawarra Coast: Port Hacking to Ulladulla",
+   "NSW_MW004": "Sydney Coast: Broken Bay to Port Hacking",
+   "NSW_MW005": "Hunter Coast: Seal Rocks to Broken Bay",
+   "NSW_MW006": "Macquarie Coast: Smoky Cape to Seal Rocks",
+   "NSW_MW007": "Coffs Coast: Wooli to Smoky Cape",
+   "NSW_MW008": "Byron Coast: Point Danger to Wooli",
+   "NSW_MW009": "Sydney Enclosed Waters"
+  }
+ },
+ "NT": {
+  "districts": {
+   "NT_PW001": "Daly",
+   "NT_PW002": "Tiwi",
+   "NT_PW003": "Arnhem",
+   "NT_PW004": "Carpentaria",
+   "NT_PW005": "Gregory",
+   "NT_PW006": "Barkly",
+   "NT_PW007": "Simpson",
+   "NT_PW008": "Lasseter",
+   "NT_PW009": "Tanami"
+  },
+  "coasts": {
+   "NT_MW001": "Beagle Bonaparte Coast: WA-NT Border to Cape Fourcroy",
+   "NT_MW002": "North Tiwi Coast: Cape Fourcroy to Cape Don",
+   "NT_MW003": "Van Diemen Gulf",
+   "NT_MW004": "Arafura Coast: Cape Don to Cape Wessel",
+   "NT_MW005": "Gove Peninsula Coast: Cape Wessel to Cape Arnhem",
+   "NT_MW006": "Roper Groote Coast: Cape Arnhem to QLD-NT Border",
+   "NT_MW007": "Darwin Harbour"
+  }
+ },
+ "QLD": {
+  "districts": {
+   "QLD_PW001": "Peninsula",
+   "QLD_PW002": "Gulf Country",
+   "QLD_PW003": "Northern Goldfields and Upper Flinders",
+   "QLD_PW004": "North Tropical Coast and Tablelands",
+   "QLD_PW005": "Herbert and Lower Burdekin",
+   "QLD_PW006": "Central Coast and Whitsundays",
+   "QLD_PW007": "Capricornia",
+   "QLD_PW008": "Central Highlands and Coalfields",
+   "QLD_PW009": "Central West",
+   "QLD_PW010": "North West",
+   "QLD_PW011": "Channel Country",
+   "QLD_PW012": "Maranoa and Warrego",
+   "QLD_PW013": "Darling Downs and Granite Belt",
+   "QLD_PW014": "Wide Bay and Burnett",
+   "QLD_PW015": "Southeast Coast"
+  },
+  "coasts": {
+   "QLD_MW001": "South East Gulf of Carpentaria: QLD-NT Border to Cape Keerweer",
+   "QLD_MW002": "North East Gulf of Carpentaria: Cape Keerweer to Crab Island",
+   "QLD_MW003": "Torres Strait",
+   "QLD_MW004": "Peninsula Coast: Sharp Point to Cape Melville",
+   "QLD_MW005": "Cooktown Coast: Cape Melville to Cape Tribulation",
+   "QLD_MW006": "Cairns Coast: Cape Tribulation to Cardwell",
+   "QLD_MW007": "Townsville Coast: Cardwell to Bowen",
+   "QLD_MW008": "Mackay Coast: Bowen to St Lawrence",
+   "QLD_MW009": "Capricornia Coast: St Lawrence to Burnett Heads",
+   "QLD_MW010": "Hervey Bay",
+   "QLD_MW011": "K'gari Coast: Sandy Cape to Double Island Point",
+   "QLD_MW012": "Sunshine Coast Waters: Double Island Point to Cape Moreton",
+   "QLD_MW013": "Moreton Bay",
+   "QLD_MW014": "Gold Coast Waters: Cape Moreton to Point Danger",
+   "QLD_MW015": "Great Barrier Reef Offshore Waters"
+  }
+ },
+ "SA": {
+  "districts": {
+   "SA_PW001": "Adelaide Metropolitan",
+   "SA_PW002": "Yorke Peninsula",
+   "SA_PW003": "Kangaroo Island",
+   "SA_PW004": "Upper South East",
+   "SA_PW005": "Lower South East",
+   "SA_PW006": "Riverland",
+   "SA_PW007": "Murraylands",
+   "SA_PW008": "Mid North",
+   "SA_PW009": "Flinders",
+   "SA_PW010": "West Coast",
+   "SA_PW011": "Eastern Eyre Peninsula",
+   "SA_PW012": "Lower Eyre Peninsula",
+   "SA_PW013": "North West Pastoral",
+   "SA_PW014": "North East Pastoral",
+   "SA_PW015": "Mount Lofty Ranges"
+  },
+  "coasts": {
+   "SA_MW001": "Far West Coast: WA-SA Border to Fowlers Bay",
+   "SA_MW002": "Upper West Coast: Fowlers Bay to Elliston",
+   "SA_MW003": "Lower West Coast: Elliston to Cape Carnot",
+   "SA_MW004": "Central Coast",
+   "SA_MW005": "Spencer Gulf",
+   "SA_MW006": "Gulf St Vincent",
+   "SA_MW007": "Investigator Strait",
+   "SA_MW008": "South Central Coast",
+   "SA_MW009": "Upper South East Coast: Murray Mouth to Cape Jaffa",
+   "SA_MW010": "Lower South East Coast: Cape Jaffa to SA-VIC Border",
+   "SA_MW011": "Adelaide Metropolitan Waters"
+  }
+ },
+ "TAS": {
+  "districts": {
+   "TAS_PW001": "Furneaux Islands",
+   "TAS_PW002": "North East",
+   "TAS_PW003": "East Coast",
+   "TAS_PW004": "Central North",
+   "TAS_PW005": "Midlands",
+   "TAS_PW006": "South East",
+   "TAS_PW007": "Upper Derwent Valley",
+   "TAS_PW008": "Central Plateau",
+   "TAS_PW009": "Western",
+   "TAS_PW010": "North West Coast",
+   "TAS_PW011": "King Island"
+  },
+  "coasts": {
+   "TAS_MW001": "Far North West Coast: Sandy Cape to Stanley",
+   "TAS_MW002": "Central North Coast: Stanley to Northern Tip of Flinders Island",
+   "TAS_MW003": "East of Flinders Island: Northern Tip of Flinders Island to St Helens Point",
+   "TAS_MW004": "Upper East Coast: St Helens Point to Wineglass Bay",
+   "TAS_MW005": "Lower East Coast: Wineglass Bay to Tasman Island",
+   "TAS_MW006": "South East Coast: Tasman Island to South East Cape",
+   "TAS_MW007": "South West Coast: South East Cape to Low Rocky Point",
+   "TAS_MW008": "Central West Coast: Low Rocky Point to Sandy Cape",
+   "TAS_MW009": "Banks Strait and Franklin Sound",
+   "TAS_MW010": "Central Plateau Lakes",
+   "TAS_MW011": "Channel",
+   "TAS_MW012": "Derwent Estuary",
+   "TAS_MW013": "Frederick Henry Bay and Norfolk Bays",
+   "TAS_MW014": "Storm Bay",
+   "TAS_MW015": "South West Lakes"
+  }
+ },
+ "VIC": {
+  "districts": {
+   "VIC_PW001": "Mallee",
+   "VIC_PW002": "Wimmera",
+   "VIC_PW003": "Northern Country",
+   "VIC_PW004": "North East",
+   "VIC_PW005": "East Gippsland",
+   "VIC_PW006": "West and South Gippsland",
+   "VIC_PW007": "Central",
+   "VIC_PW008": "North Central",
+   "VIC_PW009": "South West"
+  },
+  "coasts": {
+   "VIC_MW001": "West Coast: SA-VIC Border to Cape Otway",
+   "VIC_MW002": "Central Coast: Cape Otway to Wilsons Promontory",
+   "VIC_MW003": "Central Gippsland Coast: Wilsons Promontory to Lakes Entrance",
+   "VIC_MW004": "East Gippsland Coast: Lakes Entrance to 60nm east of Gabo Island",
+   "VIC_MW005": "Port Phillip",
+   "VIC_MW006": "Western Port",
+   "VIC_MW007": "Gippsland Lakes",
+   "VIC_MW008": "Port Phillip and Western Port"
+  }
+ },
+ "WA": {
+  "districts": {
+   "WA_PW001": "Kimberley",
+   "WA_PW002": "Pilbara",
+   "WA_PW003": "Gascoyne",
+   "WA_PW004": "Goldfields",
+   "WA_PW005": "Eucla",
+   "WA_PW006": "North Interior",
+   "WA_PW007": "South Interior",
+   "WA_PW008": "Central West",
+   "WA_PW009": "Lower West",
+   "WA_PW010": "South West",
+   "WA_PW011": "South Coastal",
+   "WA_PW012": "South East Coastal",
+   "WA_PW013": "Great Southern",
+   "WA_PW014": "Central Wheat Belt"
+  },
+  "coasts": {
+   "WA_MW001": "North Kimberley Coast: WA-NT Border to Kuri Bay",
+   "WA_MW002": "West Kimberley Coast: Kuri Bay to Wallal",
+   "WA_MW003": "Pilbara Coast East: Wallal to Cape Preston",
+   "WA_MW004": "Pilbara Coast West: Cape Preston to North West Cape",
+   "WA_MW005": "Ningaloo Coast: North West Cape to Cape Cuvier",
+   "WA_MW006": "Gascoyne Coast: Cape Cuvier to Kalbarri",
+   "WA_MW007": "Geraldton Coast: Kalbarri to Jurien Bay",
+   "WA_MW008": "Lancelin Coast: Jurien Bay to Two Rocks",
+   "WA_MW009": "Perth Coast: Two Rocks to Dawesville",
+   "WA_MW010": "Bunbury Geographe Coast: Dawesville to Cape Naturaliste",
+   "WA_MW011": "Leeuwin Coast: Cape Naturaliste to Walpole",
+   "WA_MW012": "Albany Coast: Walpole to Bremer Bay",
+   "WA_MW013": "Esperance Coast: Bremer Bay to Israelite Bay",
+   "WA_MW014": "Eucla Coast: Israelite Bay to WA-SA Border",
+   "WA_MW015": "Perth Local Waters",
+   "WA_MW016": "Melville Waters",
+   "WA_MW017": "Perth and Melville Local Waters"
+  }
+ }
+}

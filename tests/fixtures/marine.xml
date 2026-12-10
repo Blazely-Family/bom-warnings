@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<rss version="2.0">
+	<channel>
+		<title>Weather Warnings for New South Wales - marine areas (made-up test data)</title>
+		<link>https://reg.bom.gov.au/fwo/IDZ00068.warnings_marine_nsw.xml</link>
+		<item>
+			<title>05/10:00 EDT Marine Wind Warning Summary for New South Wales</title>
+			<link>http://reg.bom.gov.au/nsw/warnings/marinewind.shtml</link>
+			<pubDate>Mon, 04 Jan 2099 23:00:00 GMT</pubDate>
+		</item>
+	</channel>
+</rss>

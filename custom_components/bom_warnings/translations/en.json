@@ -1,0 +1,69 @@
+{
+  "config": {
+    "step": {
+      "user": {
+        "title": "BoM warnings",
+        "description": "Pick the state whose Bureau of Meteorology warnings to watch.",
+        "data": { "state": "State" }
+      },
+      "areas": {
+        "title": "Areas and warning types",
+        "description": "A warning counts when it covers one of these areas and is one of the ticked types.",
+        "data": {
+          "districts": "Forecast districts",
+          "coasts": "Coastal waters",
+          "extra_areas": "Extra area codes",
+          "types": "Warning types",
+          "other_types": "Other warning types",
+          "statewide": "Warnings for the whole state"
+        },
+        "data_description": {
+          "districts": "Land warnings (storms, severe weather, fire weather, heatwave) name forecast districts.",
+          "coasts": "Marine wind warnings name coastal waters. Pick only the waters that matter to you.",
+          "extra_areas": "Other BoM area codes, comma separated, e.g. a river basin for flood warnings (XXX_RC001). A warning's areas are listed in the sensor's attributes.",
+          "types": "Types of warning that count.",
+          "other_types": "Count warning types not in the list above.",
+          "statewide": "Count warnings issued for the whole state rather than named areas."
+        }
+      }
+    }
+  },
+  "options": {
+    "step": {
+      "init": {
+        "title": "Areas and warning types",
+        "description": "A warning counts when it covers one of these areas and is one of the ticked types.",
+        "data": {
+          "districts": "Forecast districts",
+          "coasts": "Coastal waters",
+          "extra_areas": "Extra area codes",
+          "types": "Warning types",
+          "other_types": "Other warning types",
+          "statewide": "Warnings for the whole state"
+        },
+        "data_description": {
+          "districts": "Land warnings (storms, severe weather, fire weather, heatwave) name forecast districts.",
+          "coasts": "Marine wind warnings name coastal waters. Pick only the waters that matter to you.",
+          "extra_areas": "Other BoM area codes, comma separated, e.g. a river basin for flood warnings (XXX_RC001). A warning's areas are listed in the sensor's attributes.",
+          "types": "Types of warning that count.",
+          "other_types": "Count warning types not in the list above.",
+          "statewide": "Count warnings issued for the whole state rather than named areas."
+        }
+      }
+    }
+  },
+  "entity": {
+    "binary_sensor": { "active": { "name": "Active" } },
+    "event": {
+      "warning": {
+        "name": "Warning",
+        "state_attributes": {
+          "event_type": {
+            "state": { "issued": "Issued", "updated": "Updated", "ended": "Ended" }
+          }
+        }
+      }
+    },
+    "sensor": { "warnings": { "name": "Warnings" } }
+  }
+}
